@@ -16,5 +16,5 @@ Why there is no getpin()
 A getpin()method will expose the user's secret pin.
 Keeping the pin private protects the user's account and prevents other people from accessing their confidential information.
 
-What could go wron if the balance were public
+What could go wrong if the balance were public
 if the balance were public ,anyone using the class could change it directly without following the wallet's rules.  
