@@ -9,7 +9,7 @@ How to run
 
 Output
 
-Why thers is no setbalance()
+Why there is no setbalance()
 A setbalance()method would allow someone outside the class to change the wallet directly.Instead, he balance should only change through methods such as deposit(),withdraw() and transfer.These methods check the rules before changing the balance.This protects the wallet from the unauthorized or incorrect changes.
 
 Why there is no getpin()
