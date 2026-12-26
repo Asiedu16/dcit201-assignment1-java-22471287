@@ -27,4 +27,20 @@ if the balance were public ,anyone using the class could change it directly with
 
 q2-inheritance
 
-How to 
+How to run
+Right-click inside VehicleTest.java.
+Select Run 'VehicleTest.main()'.
+
+Output
+
+Readme answer
+
+
+
+                  Vehicle
+                     |
+          +----------+----------+
+          |          |          |
+        Trotro      Taxi    IntercityBus
+                                |
+                              VipBus
