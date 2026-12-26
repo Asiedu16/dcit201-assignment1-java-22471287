@@ -34,13 +34,23 @@ Select Run 'VehicleTest.main()'.
 Output
 
 Readme answer
+Vehicle
+|
++----------+----------+
+|          |          |
+Trotro      Taxi    IntercityBus
+                      |
+                    VipBus
 
+q-3 polymorphism
 
+How to run
 
-                  Vehicle
-                     |
-          +----------+----------+
-          |          |          |
-        Trotro      Taxi    IntercityBus
-                                |
-                              VipBus
+Output
+
+Readme Answer
+Compile-time polymorphism is demonstrated in the Payroll class through method overloading. The two calculateBonus() methods have the same name but different parameter lists. The compiler determines which method to execute based on the arguments supplied.
+
+Run-time polymorphism is demonstrated through method overriding in HourlyEmployee, CommissionEmployee, and Intern. These subclasses provide their own implementations of methods inherited from Employee.
+
+The Employee[] array can store objects of all the subclasses because they inherit from Employee. When the program calls getRole() and calculatePay(), Java uses dynamic method dispatch to execute the implementation belonging to the actual object rather than simply using the parent class implementation. This is why each employee displays the correct role and calculates the correct pay.
