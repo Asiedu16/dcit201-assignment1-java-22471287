@@ -56,3 +56,49 @@ Compile-time polymorphism is demonstrated in the Payroll class through method ov
 Run-time polymorphism is demonstrated through method overriding in HourlyEmployee, CommissionEmployee, and Intern. These subclasses provide their own implementations of methods inherited from Employee.
 
 The Employee[] array can store objects of all the subclasses because they inherit from Employee. When the program calls getRole() and calculatePay(), Java uses dynamic method dispatch to execute the implementation belonging to the actual object rather than simply using the parent class implementation. This is why each employee displays the correct role and calculates the correct pay.
+
+q4-abstraction
+
+How to run
+Right-click inside NotificationTest.java.
+Select Run 'NotificationTest.main()'.
+
+Output
+
+Readme answer
+
+Notification is an abstract class because it represents a general notification rather than a specific notification channel.
+It contains common properties such as recipient and message, together with common methods such as getters and send().
+However, different notification channels have different implementations of:
+getChannel()
+isValidRecipient()
+getCost()
+These methods are declared abstract and implemented by the subclasses.
+
+Compile error
+Notification is abstract; cannot be instantiated
+
+Explanation
+The compiler produces this error because an abstract class cannot be instantiated directly using the new keyword. The Notification class is incomplete because it contains abstract methods that have no implementation.
+Instead, objects must be created from concrete subclasses such as:
+Notification notification =
+new SmsNotification("0241234567", "Hello student");
+This allows the subclass to provide the implementation of the abstract methods.
+
+Why Notification Is an Abstract Class While Schedulable Is an Interface
+Notification as an Abstract Class
+Notification is an abstract class because SMS, Email and Push notifications share common characteristics.
+
+It provides:
+Private final recipient and message fields.
+A constructor.
+Getter methods.
+A common send() implementation.
+Abstract methods that subclasses must implement.
+It allows code reuse and ensures that all notification types follow a common structure.
+
+Schedulable as an Interface
+Schedulable is an interface because scheduling is a behaviour that only some notification types support.
+SMS and Email notifications implement Schedulable, while PushNotification does not.
+The interface declares the schedule(String dateTime) method, which the implementing classes provide.
+An interface allows different classes to implement the same behaviour without requiring them to inherit from a common scheduling class.
