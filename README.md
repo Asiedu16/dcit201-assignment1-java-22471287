@@ -32,9 +32,9 @@ Right-click inside VehicleTest.java.
 Select Run 'VehicleTest.main()'.
 
 Code Output
-![1.png](Images/3.png)
+![3.png](Images/3.png)
 
-![2.png](Images/4.png)
+![4.png](Images/4.png)
 
 Readme answer
 Vehicle
@@ -51,7 +51,8 @@ How to run
 Right-click inside PayrollTest.java.
 Select Run 'PayrollTest.main()'.
 
-Output
+Code Output
+![5.png](Images/5.png)
 
 Readme Answer
 Compile-time polymorphism is demonstrated in the Payroll class through method overloading. The two calculateBonus() methods have the same name but different parameter lists. The compiler determines which method to execute based on the arguments supplied.
