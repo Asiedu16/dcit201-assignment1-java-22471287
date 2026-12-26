@@ -8,7 +8,8 @@ q1-encapsulation
 How to run
 
 Right-click inside WalletTest.java. 
- Select Run 'WalletTest.main()'.
+
+Select Run 'WalletTest.main()'.
 
 Code Output
 
@@ -34,6 +35,7 @@ q2-inheritance
 How to run
 
 Right-click inside VehicleTest.java.
+
 Select Run 'VehicleTest.main()'.
 
 Code Output
@@ -57,6 +59,7 @@ q-3 polymorphism
 How to run
 
 Right-click inside PayrollTest.java.
+
 Select Run 'PayrollTest.main()'.
 
 Code Output
@@ -74,7 +77,9 @@ The Employee[] array can store objects of all the subclasses because they inheri
 q4-abstraction
 
 How to run
+
 Right-click inside NotificationTest.java.
+
 Select Run 'NotificationTest.main()'.
 
 Output
