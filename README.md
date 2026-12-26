@@ -45,6 +45,8 @@ Trotro      Taxi    IntercityBus
 q-3 polymorphism
 
 How to run
+Right-click inside PayrollTest.java.
+Select Run 'PayrollTest.main()'.
 
 Output
 
