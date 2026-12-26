@@ -31,7 +31,10 @@ How to run
 Right-click inside VehicleTest.java.
 Select Run 'VehicleTest.main()'.
 
-Output
+Code Output
+![1.png](Images/3.png)
+
+![2.png](Images/4.png)
 
 Readme answer
 Vehicle
