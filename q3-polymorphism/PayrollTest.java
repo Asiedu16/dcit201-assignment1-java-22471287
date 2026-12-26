@@ -41,7 +41,7 @@ public class PayrollTest {
         }
 
         // Test overloaded bonus method
-        System.out.println("\nCustom 15% Bonus for Kwame: GHS "
+        System.out.println("\nCustom 15% Bonus for Naomi: GHS "
                 + String.format("%.2f",
                 Payroll.calculateBonus(emp1, 15)));
 
