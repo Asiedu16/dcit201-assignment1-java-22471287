@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q4-abstraction
+
 public class SmsNotification extends Notification
         implements Schedulable {
 

@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q1-encapsulation
+
 public class WalletTest {
 
     public static void main(String[] args) {

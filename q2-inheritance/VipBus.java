@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q2-inheritance
+
 public class VipBus extends IntercityBus{
     private final boolean hasWifi;
 

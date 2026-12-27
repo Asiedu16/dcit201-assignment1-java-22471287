@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q1-encapsulation
+
 public class MoMoWallet {
     private String ownerName;
     private final String phoneNumber;

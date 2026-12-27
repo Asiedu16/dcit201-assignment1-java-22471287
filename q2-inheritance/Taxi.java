@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q2-inheritance
+
 public class Taxi extends Vehicle{
     private final boolean airConditoned;
     public Taxi(String reg, double baseFare,boolean airConditoned){

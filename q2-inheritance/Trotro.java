@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q2-inheritance
+
 public class Trotro extends Vehicle {
     private final String route;
 

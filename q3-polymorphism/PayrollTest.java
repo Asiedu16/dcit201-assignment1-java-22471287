@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q3-polymorphism
+
 public class PayrollTest {
 
     public static void main(String[] args) {

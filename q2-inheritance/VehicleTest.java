@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q2-inheritance
+
 public class VehicleTest {
 
     public static void main(String[] args) {

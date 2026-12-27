@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q4-abstraction
+
 import java.util.ArrayList;
 import java.util.List;
 

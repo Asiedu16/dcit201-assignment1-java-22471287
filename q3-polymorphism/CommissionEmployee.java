@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q3-polymorphism
+
 public class CommissionEmployee extends Employee {
 
     private double salesTotal;

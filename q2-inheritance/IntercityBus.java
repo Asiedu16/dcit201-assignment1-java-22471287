@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q2-inheritance
+
 public class IntercityBus extends Vehicle {
     private String company;
     public IntercityBus(String registrationNumber, int capacity, double baseFare, String company) {

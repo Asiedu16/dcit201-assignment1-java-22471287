@@ -1,3 +1,9 @@
+// Justina Asiedu
+
+// 22471287
+
+// q4-abstraction
+
 public class PushNotification extends Notification {
 
     public PushNotification(String recipient, String message) {
