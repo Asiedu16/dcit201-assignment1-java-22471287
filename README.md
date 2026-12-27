@@ -78,12 +78,14 @@ The Employee[] array can store objects of all the subclasses because they inheri
 q4-abstraction
 
 How to run
-
 Right-click inside NotificationTest.java.
 
 Select Run 'NotificationTest.main()'.
 
-Output
+
+Code Output
+
+![6.png](Images/6.png)
 
 Readme answer
 
