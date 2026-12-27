@@ -133,3 +133,7 @@ Schedulable is an interface because scheduling is a behaviour that only some not
 SMS and Email notifications implement Schedulable, while PushNotification does not.
 The interface declares the schedule(String dateTime) method, which the implementing classes provide.
 An interface allows different classes to implement the same behaviour without requiring them to inherit from a common scheduling class.
+
+AI Usage Declaration
+
+I acknowledge that AI tools were used responsibly as a supplementary aid in preparing this assignment. Specifically, AI was used to assist with generating ideas, improving clarity, refining code structure, and checking syntax and semantic errors. However, the AI tool was not used as a substitute for my own understanding, critical thinking, or academic effort. I reviewed, evaluated, and edited the generated suggestions to ensure that the final work reflects my own understanding and meets the academic requirements of the assignment. I take full responsibility for the accuracy, originality, integrity, and final content of the work submitted.
